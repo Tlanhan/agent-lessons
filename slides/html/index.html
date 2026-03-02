@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agent & Skill 课程导航</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #1a1a2e;
+    color: #e8e8e8;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  header h1 {
+    font-size: 48px;
+    color: #e94560;
+    margin-bottom: 12px;
+  }
+
+  header p {
+    color: #888;
+    font-size: 18px;
+  }
+
+  .full-btn {
+    display: inline-block;
+    margin-bottom: 50px;
+    padding: 14px 36px;
+    background: #e94560;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background 0.2s;
+  }
+
+  .full-btn:hover { background: #c73652; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1100px;
+  }
+
+  .card {
+    background: #16213e;
+    border: 1px solid #0f3460;
+    border-radius: 12px;
+    padding: 28px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s, transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card:hover {
+    border-color: #e94560;
+    transform: translateY(-3px);
+  }
+
+  .card .num {
+    font-size: 13px;
+    color: #e94560;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .card h2 {
+    font-size: 20px;
+    color: #0f9b8e;
+    line-height: 1.4;
+  }
+
+  .card p {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.6;
+  }
+
+  footer {
+    margin-top: 60px;
+    color: #444;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>AI Agent &amp; Skill</h1>
+  <p>从零到实战的完整学习路径</p>
+</header>
+
+<a class="full-btn" href="full-course.html">▶ 播放完整课程</a>
+
+<div class="grid">
+
+  <a class="card" href="module1-what-is-agent.html">
+    <span class="num">MODULE 01</span>
+    <h2>什么是 AI Agent？</h2>
+    <p>LLM 的局限、Agent 的定义、ReAct 模式，以及你每天都在用的 Agent：Claude Code。</p>
+  </a>
+
+  <a class="card" href="module2-what-is-skill.html">
+    <span class="num">MODULE 02</span>
+    <h2>什么是 Skill？</h2>
+    <p>Skill 的本质、触发方式、文件结构，以及为什么 SKILL.md 是给 Claude 看的对话。</p>
+  </a>
+
+  <a class="card" href="module3-first-skill.html">
+    <span class="num">MODULE 03</span>
+    <h2>写第一个 Skill</h2>
+    <p>三个复杂度层次、排除规则的重要性、references/ 机制、条件分支与阶段间数据传递。</p>
+  </a>
+
+  <a class="card" href="module4-tool-use.html">
+    <span class="num">MODULE 04</span>
+    <h2>工具调用原理</h2>
+    <p>tool_use 的完整流程、工具定义协议、并行工具调用，以及 Skill 的完整工作链。</p>
+  </a>
+
+  <a class="card" href="module5-build-agent.html">
+    <span class="num">MODULE 05</span>
+    <h2>构建简单 Agent</h2>
+    <p>三种退出条件、Agentic Loop 结构、History 的作用与工程挑战。</p>
+  </a>
+
+  <a class="card" href="module6-multi-agent.html">
+    <span class="num">MODULE 06</span>
+    <h2>Multi-Agent 系统</h2>
+    <p>Orchestrator + Subagent 模式、自定义 Agent 三条核心规则、代码审查流水线实战。</p>
+  </a>
+
+  <a class="card" href="module7-capstone.html">
+    <span class="num">MODULE 07</span>
+    <h2>综合实战项目</h2>
+    <p>Vue 屎山重构系统设计，以及 Agent 迭代的四种问题与修法。</p>
+  </a>
+
+</div>
+
+<footer>用浏览器打开 · 空格键 / 方向键翻页</footer>
+
+</body>
+</html>

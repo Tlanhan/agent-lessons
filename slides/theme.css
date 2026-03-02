@@ -1,0 +1,79 @@
+/* @theme agent-course */
+@import 'gaia';
+
+:root {
+  --color-background: #1a1a2e;
+  --color-background-code: #16213e;
+  --color-foreground: #e8e8e8;
+  --color-highlight: #0f3460;
+  --color-dimmed: #888;
+}
+
+section {
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 28px;
+  padding: 50px 60px;
+}
+
+section h1 {
+  color: #e94560;
+  font-size: 48px;
+  border-bottom: 3px solid #e94560;
+  padding-bottom: 16px;
+}
+
+section h2 {
+  color: #0f9b8e;
+  font-size: 36px;
+}
+
+section h3 {
+  color: #e8c87a;
+  font-size: 30px;
+}
+
+section code {
+  background: #0f3460;
+  color: #e94560;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+section pre {
+  background: #16213e;
+  border-left: 4px solid #e94560;
+  border-radius: 8px;
+}
+
+section pre code {
+  background: transparent;
+  color: #e8e8e8;
+  padding: 0;
+}
+
+section table {
+  font-size: 24px;
+}
+
+section th {
+  background: #0f3460;
+  color: #e8c87a;
+}
+
+section blockquote {
+  border-left: 4px solid #e94560;
+  color: #aaa;
+  font-style: italic;
+}
+
+section.title-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+section.title-slide h1 {
+  font-size: 56px;
+  border: none;
+}
